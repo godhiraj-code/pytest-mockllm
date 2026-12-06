@@ -43,7 +43,7 @@ def sdk_stream(
         return TypeAdapter(cast_to).validate_python(data)
 
     client = SimpleNamespace(
-        _make_sse_decoder=streaming.SSEDecoder,
+        _make_sse_decoder=lambda *_args, **_kwargs: streaming.SSEDecoder(),
         _process_response_data=process_data,
     )
 

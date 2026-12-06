@@ -7,5 +7,5 @@ import pytest_mockllm
 
 
 def test_version_and_typing_marker():
-    assert version("pytest-mockllm") == pytest_mockllm.__version__ == "0.4.0"
+    assert version("pytest-mockllm") == pytest_mockllm.__version__ == "0.4.1"
     assert Path(pytest_mockllm.__file__).with_name("py.typed").exists()
